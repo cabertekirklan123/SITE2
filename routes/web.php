@@ -13,4 +13,5 @@ $router->group(['prefix' => 'api'], function () use ($router) {
     $router->put('/users/{id}', 'UserController@update'); // update user
     $router->patch('/users/{id}', 'UserController@update'); // partial update
     $router->delete('/users/{id}', 'UserController@delete'); // delete user
+    $router->get('/userjob/{id}', 'UserJobController@show');
 });
